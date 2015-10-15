@@ -1,9 +1,9 @@
-#Welcome to the minosegbiztositas wiki!
+##Welcome to the minosegbiztositas project!
 
-## This is a test project inconnection with a course at University of Szeged by a student.
+### This is a test project inconnection with a course at University of Szeged by a student.
 
-### Every public step about this project is available here.
+ Every public step about this project is available here.
 
-## == Members ==
+ == Members ==
 -- Richard Asztalos (mail: dsdasa1993@gmail.com)
 -- Kristof Vorosmarty

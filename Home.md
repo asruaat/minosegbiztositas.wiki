@@ -4,6 +4,12 @@
 
  Every public step about this project is available here.
 
+***
+
 **## ==== Members ==== **
-` -- Richard Asztalos (mail: dsdasa1993@gmail.com)`
+
+***
+
+` -- Richard Asztalos (mail: dsdasa1993@gmail.com)`  
+
  `-- Kristof Vorosmarty`

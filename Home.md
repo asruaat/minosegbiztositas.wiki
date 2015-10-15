@@ -6,10 +6,9 @@
 
 ***
 
- == Members ==
+## == Members ==  
 
-***
 
-` * Richard Asztalos (mail: dsdasa1993@gmail.com)`  
+`  Richard Asztalos (mail: dsdasa1993@gmail.com)`  
 
- ` * Kristof Vorosmarty`
+ `  Kristof Vorosmarty`
